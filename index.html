@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>潮汐漫溢 · 王俊凯「当·潮汐漫溢」巡演与演唱会电影资料站</title>
+    <meta name="description" content="王俊凯「当·潮汐漫溢」个人巡回演唱会与同名演唱会电影资料整理：五城十场行程、舞台亮点、电影档案、现场图集与观演指南。">
+    <meta name="keywords" content="王俊凯,当潮汐漫溢,巡回演唱会,演唱会电影,ENDLESSLY,小螃蟹">
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<!-- 顶部信息条 -->
+<div class="topbar">
+    <div class="wrap topbar-in">
+        <p class="topbar-note">《网站开发技术》课程设计 · 非官方粉丝资料站</p>
+        <p class="topbar-meta">
+            <span>巡演 2026.07.18 — 10.25</span><i></i><span>电影 2026.12.12 全国上映</span>
+        </p>
+    </div>
+</div>
+
+<!-- 站点页眉：logo + 主菜单 -->
+<header class="site-header" id="siteHeader">
+    <div class="wrap header-in">
+        <a class="logo" href="index.html" aria-label="潮汐漫溢首页">
+            <img class="logo-crab" src="images/mascot/crab.png" alt="举着 K 字钳子的小螃蟹站标">
+            <span class="logo-text">
+                <strong>潮汐漫溢</strong>
+                <small>ENDLESSLY · 2026</small>
+            </span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+        <nav class="main-nav" id="mainNav" aria-label="网站主菜单">
+            <ul>
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="tour.html">巡演档案</a></li>
+                <li><a href="tour_detail.html">巡演详情</a></li>
+                <li><a href="film.html">电影专题</a></li>
+                <li><a href="gallery.html">光影图集</a></li>
+                <li><a href="guide.html">观演指南</a></li>
+                <li><a href="about.html">关于本站</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- 首页横幅：以 bj1 主视觉为背景 -->
+    <section class="hero" aria-label="首页横幅">
+        <div class="hero-bg" role="img" aria-label="「当·潮汐漫溢」巡演主视觉背景"></div>
+        <div class="wrap hero-grid">
+            <div class="hero-copy">
+                <p class="hero-kicker"><span>2026 个人巡回演唱会</span><span>同名院线电影</span></p>
+                <h1>当<span class="dot">·</span>潮汐漫溢</h1>
+                <p class="hero-sub">KARRY WANG · THE TIDE, ENDLESSLY</p>
+                <p class="hero-lead">
+                    从重庆启程，经广州、南京、北京，在贵阳收官。五座城市、十场演出，
+                    潮水把一个夏天的合唱，带进十二月的银幕。
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-solid" href="tour.html">进入巡演档案</a>
+                    <a class="btn btn-ghost" href="film.html">电影专题</a>
+                </div>
+            </div>
+            <div class="hero-side">
+                <figure class="poster-frame">
+                    <img src="images/film/poster.jpg" alt="电影《王俊凯“当·潮汐漫溢”演唱会》官方海报">
+                    <figcaption>电影《王俊凯“当·潮汐漫溢”演唱会》官方海报</figcaption>
+                </figure>
+                <div class="hero-stats">
+                    <div><strong>05</strong><span>座城市</span></div>
+                    <div><strong>10</strong><span>场演出</span></div>
+                    <div><strong>98</strong><span>分钟片长</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-ticker">
+            <div class="wrap">
+                <a href="tour_detail.html#city1"><b>01</b><span>重庆</span>07.18—19</a>
+                <a href="tour_detail.html#city2"><b>02</b><span>广州</span>08.15—16</a>
+                <a href="tour_detail.html#city3"><b>03</b><span>南京</span>08.29—30</a>
+                <a href="tour_detail.html#city4"><b>04</b><span>北京</span>09.19—20</a>
+                <a href="tour_detail.html#city5"><b>05</b><span>贵阳</span>10.24—25</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 快讯条 -->
+    <div class="newsbar" aria-label="站点快讯">
+        <div class="wrap newsbar-in">
+            <span class="newsbar-label">潮汐快讯</span>
+            <div class="newsbar-list">
+                <a href="tour_detail.html#city1"><b>07.03</b>巡演官宣，首站重庆定档 7 月 18—19 日</a>
+                <a href="tour_detail.html#city5"><b>10.25</b>贵阳收官，五城十场全部售罄</a>
+                <a href="film.html"><b>12.12</b>同名演唱会电影全国公映</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主体：三栏门户布局（左栏目 / 中内容 / 右日程与榜单） -->
+    <div class="wrap portal">
+        <!-- 左栏：栏目分类 -->
+        <aside class="col-left" aria-label="栏目导览">
+            <section class="panel">
+                <h3 class="panel-title">栏目分类<small>INDEX</small></h3>
+                <ul class="cat-list">
+                    <li>
+                        <a href="tour.html">巡演档案<em>五城十场</em></a>
+                        <ul class="sub-list">
+                            <li><a href="tour_detail.html#city1">重庆</a></li>
+                            <li><a href="tour_detail.html#city2">广州</a></li>
+                            <li><a href="tour_detail.html#city3">南京</a></li>
+                            <li><a href="tour_detail.html#city4">北京</a></li>
+                            <li><a href="tour_detail.html#city5">贵阳</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="film.html">电影档案<em>12.12 上映</em></a>
+                        <ul class="sub-list">
+                            <li><a href="film.html#story">剧情简介</a></li>
+                            <li><a href="film.html#highlights">六大看点</a></li>
+                            <li><a href="film.html#timeline">上映时间线</a></li>
+                            <li><a href="film.html#boxoffice">票房口碑</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="gallery.html">光影图集<em>15 张</em></a>
+                        <ul class="sub-list">
+                            <li><a href="gallery.html">主视觉</a></li>
+                            <li><a href="gallery.html">舞台现场</a></li>
+                            <li><a href="gallery.html">电影物料</a></li>
+                            <li><a href="gallery.html">小螃蟹</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="guide.html">观演指南<em>问答 · 留言</em></a>
+                    </li>
+                    <li>
+                        <a href="about.html">关于本站<em>设计说明</em></a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="panel">
+                <h3 class="panel-title">数据速览<small>FACTS</small></h3>
+                <div class="stat-list">
+                    <div><strong>5</strong><span>巡演城市</span></div>
+                    <div><strong>10</strong><span>演出场次</span></div>
+                    <div><strong>140+</strong><span>演出分钟</span></div>
+                    <div><strong>98</strong><span>电影片长</span></div>
+                </div>
+            </section>
+
+            <section class="panel crab-panel">
+                <img src="images/mascot/crab.png" alt="蓝色小螃蟹卡通形象">
+                <p><b>小螃蟹的便签</b>蓝是潮汐的颜色。把想说的话留在留言墙，让潮声替你带到现场。</p>
+                <p style="margin-top:10px;"><a class="panel-more" href="guide.html#wall">去留言墙 →</a></p>
+            </section>
+        </aside>
+
+        <!-- 中栏：焦点内容 -->
+        <div class="col-main">
+            <section aria-label="本期焦点">
+                <div class="sec-head">
+                    <div class="sec-head-main">
+                        <span class="sec-no">01</span>
+                        <div>
+                            <h2>本期焦点</h2>
+                            <p>一组舞台照、一场巡演、一部电影，拼出 2026 年的潮汐</p>
+                        </div>
+                    </div>
+                    <a class="sec-more" href="gallery.html">进入图集 →</a>
+                </div>
+
+                <a class="focus-card" href="gallery.html" data-reveal>
+                    <img src="images/gallery/g9-blue-stage.jpg" alt="「当·潮汐漫溢」巡回演唱会舞台照：蓝发造型的王俊凯握着话筒">
+                    <div class="focus-copy">
+                        <span class="tag tag-hot">现场切片 · CONCERT</span>
+                        <h3>蓝发、黑装、全开麦：潮汐漫溢的现场质感</h3>
+                        <p>五城十场，单场约 28 首曲目、时长超过 140 分钟，全程全开麦。镜头留下的，是舞台灯光亮起时最直接的那一面。</p>
+                    </div>
+                </a>
+
+                <div class="feature-pair" style="margin-top:20px;">
+                    <article class="feature-box">
+                        <a class="feature-thumb" href="film.html" aria-label="进入电影专题">
+                            <img src="images/film/poster.jpg" alt="电影《王俊凯“当·潮汐漫溢”演唱会》海报缩略图">
+                        </a>
+                        <div class="feature-body">
+                            <span class="tag tag-hot">电影专题</span>
+                            <h3><a href="film.html">把整场巡演，搬进 98 分钟的银幕</a></h3>
+                            <p>2026 年 12 月 12 日全国公映，聚焦北京站现场，收录 28 首歌曲，是王俊凯出道 13 年来首部个人演唱会院线电影。</p>
+                        </div>
+                    </article>
+                    <article class="feature-box">
+                        <a class="feature-thumb" href="tour_detail.html#city5" aria-label="查看贵阳收官站">
+                            <img src="images/gallery/g13-forest-stage.jpg" alt="巡演舞台上的森林装置与演唱身影">
+                        </a>
+                        <div class="feature-body">
+                            <span class="tag">巡演档案</span>
+                            <h3><a href="tour_detail.html#city5">贵阳收官：潮水暂歇，十场售罄</a></h3>
+                            <p>从 7 月 18 日重庆首场到 10 月 25 日贵阳收官，五城各演两场。舞台上的树、水幕与星光，被收进同一本夏天的档案。</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section aria-label="巡演动态" data-reveal>
+                <div class="sec-head">
+                    <div class="sec-head-main">
+                        <span class="sec-no">02</span>
+                        <div>
+                            <h2>潮汐动态</h2>
+                            <p>按时间整理的巡演与电影节点</p>
+                        </div>
+                    </div>
+                    <a class="sec-more" href="film.html#timeline">完整时间线 →</a>
+                </div>
+                <ul class="news-list">
+                    <li>
+                        <time datetime="2026-12-26">12.26</time>
+                        <span class="tag tag-hot">电影</span>
+                        <h3><a href="film.html#boxoffice">电影票房突破 7000 万，累计超 7700 万元，位列贺岁档第二</a></h3>
+                        <span class="go">阅读 →</span>
+                    </li>
+                    <li>
+                        <time datetime="2026-12-15">12.15</time>
+                        <span class="tag">口碑</span>
+                        <h3><a href="film.html#boxoffice">猫眼开分 9.6 分，演唱会电影收获高口碑</a></h3>
+                        <span class="go">阅读 →</span>
+                    </li>
+                    <li>
+                        <time datetime="2026-12-12">12.12</time>
+                        <span class="tag tag-hot">电影</span>
+                        <h3><a href="film.html">《王俊凯“当·潮汐漫溢”演唱会》正式登陆全国院线</a></h3>
+                        <span class="go">阅读 →</span>
+                    </li>
+                    <li>
+                        <time datetime="2026-12-10">12.10</time>
+                        <span class="tag">活动</span>
+                        <h3><a href="film.html#timeline">“潮汐共此时”电影嘉年华开启限量点映</a></h3>
+                        <span class="go">阅读 →</span>
+                    </li>
+                    <li>
+                        <time datetime="2026-10-25">10.25</time>
+                        <span class="tag">巡演</span>
+                        <h3><a href="tour_detail.html#city5">贵阳站收官，五城十场门票全部售罄</a></h3>
+                        <span class="go">阅读 →</span>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- 右栏：日程、电影速递、热读榜、图集预览 -->
+        <aside class="col-right" aria-label="速览信息">
+            <section class="panel">
+                <h3 class="panel-title">巡演日程<small>SCHEDULE</small></h3>
+                <table class="schedule-mini">
+                    <thead>
+                        <tr><th>站</th><th>城市</th><th>日期</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01</td><td>重庆</td><td>07.18—19</td></tr>
+                        <tr><td>02</td><td>广州</td><td>08.15—16</td></tr>
+                        <tr><td>03</td><td>南京</td><td>08.29—30</td></tr>
+                        <tr><td>04</td><td>北京</td><td>09.19—20</td></tr>
+                        <tr><td>05</td><td>贵阳</td><td>10.24—25</td></tr>
+                    </tbody>
+                </table>
+                <a class="panel-more" href="tour.html">查看完整行程 →</a>
+            </section>
+
+            <section class="panel">
+                <h3 class="panel-title">电影速递<small>FILM</small></h3>
+                <div class="film-mini">
+                    <a href="film.html" aria-label="进入电影专题">
+                        <img src="images/film/poster.jpg" alt="电影《王俊凯“当·潮汐漫溢”演唱会》海报">
+                    </a>
+                    <div>
+                        <h4><a href="film.html" style="color:inherit;">当·潮汐漫溢 演唱会</a></h4>
+                        <p>2026.12.12 全国上映，片长 98 分钟，收录 28 首现场曲目。</p>
+                        <p class="meta">猫眼开分 9.6 · 贺岁档票房第二</p>
+                    </div>
+                </div>
+                <a class="panel-more" href="film.html">进入电影专题 →</a>
+            </section>
+
+            <section class="panel">
+                <h3 class="panel-title">本周热读<small>RANK</small></h3>
+                <ol class="rank-list">
+                    <li><b>1</b><a href="film.html#boxoffice">票房破 7700 万，演唱会电影为何被看见<small>电影 · 12.26</small></a></li>
+                    <li><b>2</b><a href="tour_detail.html#city4">北京站：五棵松的生日场与《那页夏天》<small>巡演 · 09.19</small></a></li>
+                    <li><b>3</b><a href="tour_detail.html#city2">广州站：四面台与 360° 环绕水幕<small>巡演 · 08.15</small></a></li>
+                    <li><b>4</b><a href="tour_detail.html#city5">贵阳收官：十场售罄，潮水暂歇<small>巡演 · 10.24</small></a></li>
+                    <li><b>5</b><a href="tour_detail.html#city1">首站重庆：以《破晓》开场<small>巡演 · 07.18</small></a></li>
+                </ol>
+            </section>
+
+            <section class="panel">
+                <h3 class="panel-title">图集预览<small>PHOTO</small></h3>
+                <div class="mini-gallery">
+                    <a href="gallery.html" aria-label="查看图集：蓝发舞台"><img src="images/gallery/g11-closeup.jpg" alt="蓝发造型舞台近景"></a>
+                    <a href="gallery.html" aria-label="查看图集：白衬衫舞台"><img src="images/gallery/g10-light-shirt.jpg" alt="白衬衫造型舞台照"></a>
+                    <a href="gallery.html" aria-label="查看图集：电影海报"><img src="images/gallery/g6-poster.jpg" alt="演唱会电影海报"></a>
+                    <a href="gallery.html" aria-label="查看图集：小螃蟹"><img src="images/gallery/g8-crab.jpg" alt="蓝色小螃蟹应援形象"></a>
+                </div>
+                <a class="panel-more" href="gallery.html">查看全部 15 张 →</a>
+            </section>
+        </aside>
+    </div>
+
+    <!-- 现场切片：以 bj2 为背景的整幅段落 -->
+    <section class="stage-band" aria-label="现场切片">
+        <div class="wrap">
+            <p class="stage-kicker">LIVE · 2026.07 — 2026.10</p>
+            <h2>“当潮汐漫溢，我们再次见面。”</h2>
+            <p class="quote-src">—— 巡演主视觉上的那句话，后来也被写进了电影里。</p>
+            <div class="stage-notes">
+                <div><b>5 城 10 场</b><span>重庆 / 广州 / 南京 / 北京 / 贵阳</span></div>
+                <div><b>28 首</b><span>单场曲目，全程全开麦</span></div>
+                <div><b>140+ 分钟</b><span>无嘉宾、少串场的完整舞台</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 五站巡演 -->
+    <section class="section" aria-label="五站巡演">
+        <div class="wrap">
+            <div class="sec-head" data-reveal>
+                <div class="sec-head-main">
+                    <span class="sec-no">03</span>
+                    <div>
+                        <h2>五站巡演</h2>
+                        <p>从山城到林城，一条由北向南再向西南的潮汐线</p>
+                    </div>
+                </div>
+                <a class="sec-more" href="tour.html">巡演列表页 →</a>
+            </div>
+
+            <div class="station-strip">
+                <a class="station-card" href="tour_detail.html#city1" data-char="渝" data-reveal>
+                    <span class="no">STATION 01</span>
+                    <h3>重庆</h3>
+                    <span class="date">07.18 — 07.19</span>
+                    <p class="venue">华熙生物·润百颜ECM中心<br>巡演首站 · 家乡开唱</p>
+                    <p class="note">以《破晓》开场，十场潮汐由此启程。</p>
+                    <span class="enter">查看本站 →</span>
+                </a>
+                <a class="station-card" href="tour_detail.html#city2" data-char="穗" data-reveal>
+                    <span class="no">STATION 02</span>
+                    <h3>广州</h3>
+                    <span class="date">08.15 — 08.16</span>
+                    <p class="venue">宝能广州国际体育演艺中心<br>四面台 · 环幕水景</p>
+                    <p class="note">《WJK》新专辑曲目在羊城首唱。</p>
+                    <span class="enter">查看本站 →</span>
+                </a>
+                <a class="station-card" href="tour_detail.html#city3" data-char="宁" data-reveal>
+                    <span class="no">STATION 03</span>
+                    <h3>南京</h3>
+                    <span class="date">08.29 — 08.30</span>
+                    <p class="venue">梦之蓝青奥体育公园体育馆<br>流动与自我重塑</p>
+                    <p class="note">夏末的金陵，潮水漫过青奥江畔。</p>
+                    <span class="enter">查看本站 →</span>
+                </a>
+                <a class="station-card" href="tour_detail.html#city4" data-char="京" data-reveal>
+                    <span class="no">STATION 04</span>
+                    <h3>北京</h3>
+                    <span class="date">09.19 — 09.20</span>
+                    <p class="venue">华熙生物·润百颜ECM中心<br>生日前夕 · 电影取材站</p>
+                    <p class="note">新歌《那页夏天》全球首唱。</p>
+                    <span class="enter">查看本站 →</span>
+                </a>
+                <a class="station-card" href="tour_detail.html#city5" data-char="筑" data-reveal>
+                    <span class="no">STATION 05</span>
+                    <h3>贵阳</h3>
+                    <span class="date">10.24 — 10.25</span>
+                    <p class="venue">贵阳体育馆<br>巡演收官 · 十场售罄</p>
+                    <p class="note">五场专属彩带，为这个夏天收尾。</p>
+                    <span class="enter">查看本站 →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 光影精选 -->
+    <section class="section" aria-label="光影精选">
+        <div class="wrap">
+            <div class="sec-head" data-reveal>
+                <div class="sec-head-main">
+                    <span class="sec-no">04</span>
+                    <div>
+                        <h2>光影精选</h2>
+                        <p>主视觉、舞台瞬间与电影物料</p>
+                    </div>
+                </div>
+                <a class="sec-more" href="gallery.html">光影图集 →</a>
+            </div>
+            <div class="gallery-strip" data-reveal>
+                <a href="gallery.html">
+                    <img src="images/gallery/g9-blue-stage.jpg" alt="蓝发造型舞台照" style="object-position:center 12%;">
+                    <span>舞台现场 · 蓝发与黑装</span>
+                </a>
+                <a href="gallery.html">
+                    <img src="images/gallery/g11-closeup.jpg" alt="蓝发造型演唱近景" style="object-position:center 18%;">
+                    <span>舞台近景 · 握麦演唱</span>
+                </a>
+                <a href="gallery.html">
+                    <img src="images/gallery/g13-forest-stage.jpg" alt="森林装置舞台">
+                    <span>舞台装置 · 树与苔藓</span>
+                </a>
+                <a href="gallery.html">
+                    <img src="images/gallery/g6-poster.jpg" alt="演唱会电影海报">
+                    <span>电影物料 · 官方海报</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrap">
+        <section class="cta-band" data-reveal>
+            <div>
+                <h2>把想说的话，留在潮汐里</h2>
+                <p>观演指南整理了常见问题；留言墙可以写下你的应援。留言只保存在当前浏览器，不会上传。</p>
+            </div>
+            <a class="btn btn-solid" href="guide.html#wall">去留言墙</a>
+        </section>
+    </div>
+</main>
+
+<!-- 页脚：版权、地址、姓名学号 -->
+<footer class="site-footer">
+    <div class="wrap footer-top">
+        <div class="footer-brand">
+            <img src="images/mascot/crab.png" alt="小螃蟹站标">
+            <div>
+                <strong>潮汐漫溢</strong>
+                <p>王俊凯「当·潮汐漫溢」巡演与同名演唱会电影资料整理。非官方站点，仅作课程设计展示。</p>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>栏目导航</h4>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="tour.html">巡演档案</a></li>
+                <li><a href="film.html">电影专题</a></li>
+                <li><a href="gallery.html">光影图集</a></li>
+                <li><a href="guide.html">观演指南</a></li>
+                <li><a href="about.html">关于本站</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>巡演五站</h4>
+            <ul>
+                <li><a href="tour_detail.html#city1">重庆 · 07.18—19</a></li>
+                <li><a href="tour_detail.html#city2">广州 · 08.15—16</a></li>
+                <li><a href="tour_detail.html#city3">南京 · 08.29—30</a></li>
+                <li><a href="tour_detail.html#city4">北京 · 09.19—20</a></li>
+                <li><a href="tour_detail.html#city5">贵阳 · 10.24—25</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>课程信息</h4>
+            <address>
+                <p>地址：人工智能学院</p>
+                <p>《网站开发技术》课程设计</p>
+                <p>© 2026 潮汐漫溢 · 仅用于课程学习展示</p>
+            </address>
+            <!-- 请在此处填写你的姓名与学号 -->
+            <p class="student-line">姓名：<b>________</b>　学号：<b>____________</b></p>
+        </div>
+    </div>
+    <div class="wrap footer-bottom">
+        <span>潮汐漫溢 · ENDLESSLY · 2026</span>
+        <span>演出与电影信息整理自公开报道，图片版权归原作者所有。</span>
+    </div>
+</footer>
+
+<button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
