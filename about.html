@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于本站 · 当潮汐漫溢｜王俊凯巡演与演唱会电影资料站</title>
+    <meta name="description" content="「当潮汐漫溢」资料站的设计说明：主题定位、三栏门户版式、色彩与字体、七个页面的结构、技术实现与资料来源。">
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-about">
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+    <div class="wrap topbar-in">
+        <p class="topbar-note">《网站开发技术》课程设计 · 非官方粉丝资料站</p>
+        <p class="topbar-meta">
+            <span>巡演 2026.07.18 — 10.25</span><i></i><span>电影 2026.12.12 全国上映</span>
+        </p>
+    </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+    <div class="wrap header-in">
+        <a class="logo" href="index.html" aria-label="潮汐漫溢首页">
+            <img class="logo-crab" src="images/mascot/crab.png" alt="举着 K 字钳子的小螃蟹站标">
+            <span class="logo-text">
+                <strong>潮汐漫溢</strong>
+                <small>ENDLESSLY · 2026</small>
+            </span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+        <nav class="main-nav" id="mainNav" aria-label="网站主菜单">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="tour.html">巡演档案</a></li>
+                <li><a href="tour_detail.html">巡演详情</a></li>
+                <li><a href="film.html">电影专题</a></li>
+                <li><a href="gallery.html">光影图集</a></li>
+                <li><a href="guide.html">观演指南</a></li>
+                <li><a href="about.html" class="active">关于本站</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="page-head">
+        <div class="wrap page-head-in">
+            <nav class="breadcrumb" aria-label="当前位置">
+                <a href="index.html">首页</a><span>/</span><span>关于本站</span>
+            </nav>
+            <p class="eyebrow">ABOUT THIS SITE · 说明页</p>
+            <h1>关于本站</h1>
+            <p class="page-desc">
+                这是一个围绕王俊凯「当·潮汐漫溢」巡回演唱会与同名演唱会电影制作的静态资料站，
+                也是《网站开发技术》课程的期末设计作品。
+            </p>
+            <p class="page-meta">
+                <span><b>07</b>个页面</span>
+                <span><b>01</b>份外部样式表</span>
+                <span><b>01</b>份原生脚本</span>
+                <span><b>非官方</b>课程作业</span>
+            </p>
+        </div>
+    </section>
+
+    <div class="wrap page-body">
+        <div class="about-grid">
+            <!-- 左侧：设计说明正文 -->
+            <div class="about-main">
+                <section class="prose">
+                    <h2>一、主题与定位</h2>
+                    <p>
+                        本站只做一件事：把 2026 年「当·潮汐漫溢」巡回演唱会和随后上映的同名演唱会纪录电影整理清楚。
+                        全站内容围绕巡演五站行程、分站看点、电影档案、现场图集与观演指南展开，
+                        不混入无关的影视作品或娱乐资讯，保证主题集中、资料可查。
+                    </p>
+                    <p>
+                        站名取自巡演标题“当·潮汐漫溢”，主题英文名 Endlessly 意为潮水不息、无尽生长。
+                        首页横幅使用课程提供的 bj1 主视觉作为背景，“现场切片”整幅段落使用 bj2 舞台大屏图，
+                        小螃蟹形象则作为站标、侧栏便签和留言墙的引导角色反复出现。
+                    </p>
+                </section>
+
+                <blockquote class="pull-quote">
+                    <p>“潮起潮落，光影漫溢。把一场夏天的巡演，整理成一本可以翻阅的档案。”</p>
+                    <cite>—— 本站设计说明</cite>
+                </blockquote>
+
+                <section class="prose" style="margin-top:32px;">
+                    <h2>二、版式与视觉</h2>
+                    <p>
+                        首页借鉴传统门户网站的信息组织方式：顶部是信息条、站标与主菜单，
+                        主体分成“左栏栏目分类树 + 中栏焦点内容 + 右栏日程与热读榜”三栏，
+                        往下依次是现场切片、五站巡演和光影精选。这样既方便快速找到资料，也让首页有足够的信息密度。
+                    </p>
+                    <p>
+                        配色以夜海墨蓝、深海蓝、潮汐冰蓝和泡沫白为主，所有颜色集中写在
+                        <code>css/style.css</code> 顶部的变量里；标题使用思源宋体一类的衬线字，
+                        正文使用思源黑体／微软雅黑，英文与数字用 Bodoni MT 增加版面节奏。
+                        页面只保留悬停、滚动显现和灯箱这类轻量过渡，没有背景音乐与大幅动画。
+                    </p>
+                    <div class="color-swatches">
+                        <div class="swatch"><i style="background:#03101d;"></i><div><b>夜海墨蓝</b><span>#03101D · 最深底色</span></div></div>
+                        <div class="swatch"><i style="background:#0a2439;"></i><div><b>深海蓝</b><span>#0A2439 · 页眉与面板</span></div></div>
+                        <div class="swatch"><i style="background:#0c2b44;"></i><div><b>面板蓝</b><span>#0C2B44 · 卡片底色</span></div></div>
+                        <div class="swatch"><i style="background:#8fd6f3;"></i><div><b>潮汐冰蓝</b><span>#8FD6F3 · 强调与链接</span></div></div>
+                        <div class="swatch"><i style="background:#dce9f3;"></i><div><b>泡沫白</b><span>#DCE9F3 · 正文文字</span></div></div>
+                        <div class="swatch"><i style="background:#f5fafd;"></i><div><b>浪尖白</b><span>#F5FAFD · 标题文字</span></div></div>
+                    </div>
+                </section>
+
+                <section class="prose" style="margin-top:34px;">
+                    <h2>三、页面结构</h2>
+                    <p>全站共 7 个静态页面，均为 UTF-8 编码、HTML5 文档，统一引用外部样式表与脚本。</p>
+                </section>
+
+                <div class="table-wrap" style="margin-top:16px;">
+                    <table class="data-table page-index-table">
+                        <caption>站点地图与页面类型</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">页面</th>
+                                <th scope="col">类型</th>
+                                <th scope="col">主要内容</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><a href="index.html">index.html</a></td>
+                                <td>首页</td>
+                                <td>横幅、快讯、三栏门户、现场切片、五站卡片、图集精选</td>
+                            </tr>
+                            <tr>
+                                <td><a href="tour.html">tour.html</a></td>
+                                <td>列表页</td>
+                                <td>五站筛选列表、行程总表、票档与观演提示</td>
+                            </tr>
+                            <tr>
+                                <td><a href="tour_detail.html">tour_detail.html</a></td>
+                                <td>详情页</td>
+                                <td>五个分站锚点、舞台看点、本站档案、上一篇下一篇</td>
+                            </tr>
+                            <tr>
+                                <td><a href="film.html">film.html</a></td>
+                                <td>专题页 / 详情页</td>
+                                <td>海报、影片档案表、剧情背景、六大看点、时间线、票房口碑</td>
+                            </tr>
+                            <tr>
+                                <td><a href="gallery.html">gallery.html</a></td>
+                                <td>图集列表页</td>
+                                <td>四类筛选、15 张图片、灯箱翻页与键盘操作</td>
+                            </tr>
+                            <tr>
+                                <td><a href="guide.html">guide.html</a></td>
+                                <td>互动页</td>
+                                <td>观演提示、六问折叠问答、留言墙表单校验与本地存储</td>
+                            </tr>
+                            <tr>
+                                <td><a href="about.html">about.html</a></td>
+                                <td>说明页</td>
+                                <td>设计思路、页面结构、技术清单、资料来源</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <section class="prose" style="margin-top:36px;">
+                    <h2>四、技术实现</h2>
+                    <p>本学期课程涉及的知识点均落在具体页面里，而不是单独堆在一页展示：</p>
+                    <div class="tech-grid">
+                        <div class="tech-item"><b>HTML5 语义化结构</b><span>header、nav、main、section、article、aside、footer、figure、table 等标签搭建页面骨架。</span></div>
+                        <div class="tech-item"><b>外部 CSS 统一样式</b><span>css/style.css 集中管理配色、字体、间距、表格、链接、表单与响应式断点。</span></div>
+                        <div class="tech-item"><b>表格与列表</b><span>行程总表、影片档案表、站点地图；有序列表做热读榜与时间线，无序列表做导航与分类树。</span></div>
+                        <div class="tech-item"><b>表单与校验</b><span>留言墙包含文本框、下拉选择、多行文本与字数统计；JavaScript 完成非空、长度、选项校验。</span></div>
+                        <div class="tech-item"><b>锚点与返回链接</b><span>五站详情用 #city1—#city5 锚点跳转；列表页与详情页之间保留返回按钮和上下站链接。</span></div>
+                        <div class="tech-item"><b>原生 JavaScript 交互</b><span>移动端菜单、回到顶部、巡演/图集筛选、图集灯箱、问答折叠、滚动高亮。</span></div>
+                        <div class="tech-item"><b>localStorage 本地存储</b><span>留言墙把新留言保存在当前浏览器，刷新后仍可看到；不上传任何服务器。</span></div>
+                        <div class="tech-item"><b>图片优化与响应式</b><span>全部图片压缩到 100KB 以内；三栏在窄屏下折叠为单栏，导航切换为折叠菜单。</span></div>
+                    </div>
+                </section>
+
+                <section class="prose" style="margin-top:36px;" id="sources">
+                    <h2>五、资料来源与版权说明</h2>
+                    <p>巡演与电影的时间、场馆、票价、曲目、票房等信息均整理自公开报道，仅用于课程学习展示；如有更新，请以官方发布为准。</p>
+                    <ol class="source-list">
+                        <li>百度百科：“王俊凯‘当·潮汐漫溢’巡回演唱会”“王俊凯‘当·潮汐漫溢’演唱会（演唱会纪录影片）”词条，2026 年 12 月查阅。</li>
+                        <li>国际在线 / 北方网：《电影〈王俊凯“当·潮汐漫溢”演唱会〉嘉年华限量点映开启并发布海报》，2026-12-10。</li>
+                        <li>新黄河 / 济南时报：《电影〈王俊凯“当·潮汐漫溢”演唱会〉正式登陆全国院线 看点揭晓》，2026-12-14。</li>
+                        <li>证券日报：《进口片领跑贺岁档 演唱会电影开辟院线新增量》，2026-12 月（贺岁档票房数据）。</li>
+                        <li>图片素材：bj1、bj2 与小螃蟹原画（crab.jpg）来自课程提供的“总体方向/images”文件夹；电影官方海报与部分舞台照来自微博、百度图片等公开页面，版权归原作者及出品方所有。</li>
+                    </ol>
+                </section>
+
+                <section class="prose" style="margin-top:36px;">
+                    <h2>六、Dreamweaver 编辑提示</h2>
+                    <p>
+                        站点全部使用相对路径，目录结构保持 <code>潮汐漫溢/</code> 下的
+                        <code>index.html</code> 等 7 个页面与 <code>css/</code>、<code>js/</code>、<code>images/</code> 三个文件夹不变即可。
+                        在 Dreamweaver 中把“潮汐漫溢”文件夹设为本地站点根目录，搜索 <code>student-line</code>
+                        可以一次找到全部页脚的姓名学号位置并逐一替换。图片如需更换，保持原文件名覆盖即可；
+                        若改名，请同步修改对应页面中的 <code>src</code> 与 <code>href</code>。
+                    </p>
+                    <p>
+                        由于页面使用了 HTML5 语义标签与 CSS Grid / Flex 布局，建议在 Dreamweaver 的“代码”或“实时视图”中编辑，
+                        并用 Chrome 或 Edge 预览实际效果。
+                    </p>
+                </section>
+            </div>
+
+            <!-- 右侧：要求对照与声明 -->
+            <aside aria-label="作业要求对照">
+                <section class="panel">
+                    <h3 class="panel-title">作业要求对照<small>CHECK</small></h3>
+                    <ul class="check-list">
+                        <li>
+                            <span class="idx">01</span>
+                            <div>
+                                <h3>页面 6—10 页</h3>
+                                <p>共 7 个静态页面，首页、列表页、详情页、专题页、图集页、互动页、说明页齐全。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">02</span>
+                            <div>
+                                <h3>首页四要素</h3>
+                                <p>站标、主菜单、主体内容、页脚版权与地址完整；页脚含姓名、学号填写位。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">03</span>
+                            <div>
+                                <h3>列表页与详情页</h3>
+                                <p>tour.html 为巡演列表，tour_detail.html 为分站详情；film.html 为电影详情专题，gallery.html 为图集列表。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">04</span>
+                            <div>
+                                <h3>统一 CSS 修饰</h3>
+                                <p>全部页面仅引用一份外部样式表，链接、表格、文字、图片、表单风格一致。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">05</span>
+                            <div>
+                                <h3>无空链接与错误链接</h3>
+                                <p>所有导航、锚点、返回与图片路径均为真实有效地址，详情页可原路返回。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">06</span>
+                            <div>
+                                <h3>图片 ≤100KB 与轻量动画</h3>
+                                <p>images 目录内全部图片均小于 100KB（最大约 96KB），仅保留轻量悬停与过渡效果。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="note-box" style="margin-top:20px;">
+                    <h3>本站声明</h3>
+                    <p>本站为非官方粉丝资料站，与王俊凯本人、工作室、演出主办方及影片出品方均无关联。</p>
+                    <p>不提供票务、不盈利、不开启打赏；所有资料与图片仅用于课程设计展示，如有侵权请联系删除。</p>
+                    <p style="margin-top:10px;"><a class="panel-more" href="guide.html#wall">去留言墙留言 →</a></p>
+                </section>
+
+                <section class="panel" style="margin-top:20px;">
+                    <h3 class="panel-title">站点信息<small>INFO</small></h3>
+                    <table class="film-meta-table">
+                        <tbody>
+                            <tr><th scope="row">站点名称</th><td>潮汐漫溢</td></tr>
+                            <tr><th scope="row">站点类型</th><td>静态资料展示站</td></tr>
+                            <tr><th scope="row">页面数量</th><td>7 页</td></tr>
+                            <tr><th scope="row">制作工具</th><td>Dreamweaver / 文本编辑器</td></tr>
+                            <tr><th scope="row">完成时间</th><td>2026 年 12 月</td></tr>
+                            <tr><th scope="row">适用课程</th><td>《网站开发技术》</td></tr>
+                        </tbody>
+                    </table>
+                </section>
+            </aside>
+        </div>
+
+        <nav class="detail-footer-nav" aria-label="页面跳转">
+            <a class="back-link" href="index.html">← 返回首页</a>
+            <a class="back-link" href="tour.html">查看巡演档案 →</a>
+            <a class="back-link" href="guide.html">去观演指南 →</a>
+        </nav>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap footer-top">
+        <div class="footer-brand">
+            <img src="images/mascot/crab.png" alt="小螃蟹站标">
+            <div>
+                <strong>潮汐漫溢</strong>
+                <p>王俊凯「当·潮汐漫溢」巡演与同名演唱会电影资料整理。非官方站点，仅作课程设计展示。</p>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>栏目导航</h4>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="tour.html">巡演档案</a></li>
+                <li><a href="film.html">电影专题</a></li>
+                <li><a href="gallery.html">光影图集</a></li>
+                <li><a href="guide.html">观演指南</a></li>
+                <li><a href="about.html">关于本站</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>本页导航</h4>
+            <ul>
+                <li><a href="about.html#sources">资料来源</a></li>
+                <li><a href="guide.html#faq">常见问题</a></li>
+                <li><a href="film.html#highlights">电影看点</a></li>
+                <li><a href="tour_detail.html">巡演分站</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>课程信息</h4>
+            <address>
+                <p>地址：人工智能学院</p>
+                <p>《网站开发技术》课程设计</p>
+                <p>© 2026 潮汐漫溢 · 仅用于课程学习展示</p>
+            </address>
+            <p class="student-line">姓名：<b>________</b>　学号：<b>____________</b></p>
+        </div>
+    </div>
+    <div class="wrap footer-bottom">
+        <span>潮汐漫溢 · ENDLESSLY · 2026</span>
+        <span>演出与电影信息整理自公开报道，图片版权归原作者所有。</span>
+    </div>
+</footer>
+
+<button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>

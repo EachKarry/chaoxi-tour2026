@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>观演指南与留言墙 · 当潮汐漫溢｜王俊凯巡演与演唱会电影资料站</title>
+    <meta name="description" content="「当·潮汐漫溢」观演指南、常见问题与应援留言墙：强实名入场提示、电影与巡演的关系、留言表单校验与本地存储。">
+    <link rel="icon" type="image/png" href="images/icons/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-guide">
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+    <div class="wrap topbar-in">
+        <p class="topbar-note">《网站开发技术》课程设计 · 非官方粉丝资料站</p>
+        <p class="topbar-meta">
+            <span>巡演 2026.07.18 — 10.25</span><i></i><span>电影 2026.12.12 全国上映</span>
+        </p>
+    </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+    <div class="wrap header-in">
+        <a class="logo" href="index.html" aria-label="潮汐漫溢首页">
+            <img class="logo-crab" src="images/mascot/crab.png" alt="举着 K 字钳子的小螃蟹站标">
+            <span class="logo-text">
+                <strong>潮汐漫溢</strong>
+                <small>ENDLESSLY · 2026</small>
+            </span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+        <nav class="main-nav" id="mainNav" aria-label="网站主菜单">
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="tour.html">巡演档案</a></li>
+                <li><a href="tour_detail.html">巡演详情</a></li>
+                <li><a href="film.html">电影专题</a></li>
+                <li><a href="gallery.html">光影图集</a></li>
+                <li><a href="guide.html" class="active">观演指南</a></li>
+                <li><a href="about.html">关于本站</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="main">
+    <section class="page-head">
+        <div class="wrap page-head-in">
+            <nav class="breadcrumb" aria-label="当前位置">
+                <a href="index.html">首页</a><span>/</span><span>观演指南</span>
+            </nav>
+            <p class="eyebrow">GUIDE &amp; WALL · 互动页</p>
+            <h1>观演指南与留言墙</h1>
+            <p class="page-desc">
+                巡演已经收官，电影也已上映。这一页收好观演提示与常见问题，
+                也留了一面留言墙，让没说完的话有地方落笔。
+            </p>
+            <p class="page-meta">
+                <span><b>06</b>条观演提示</span>
+                <span><b>06</b>个常见问题</span>
+                <span><b>留言本地保存</b>不上传</span>
+            </p>
+        </div>
+    </section>
+
+    <div class="wrap page-body">
+        <div class="guide-layout">
+            <!-- 左栏：指南与问答 -->
+            <div class="guide-main">
+                <section class="guide-block">
+                    <div class="sec-head">
+                        <div class="sec-head-main">
+                            <span class="sec-no">01</span>
+                            <div>
+                                <h2>观演与礼仪</h2>
+                                <p>整理自巡演官方提示与公开报道，供回看与参考</p>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="check-list">
+                        <li>
+                            <span class="idx">01</span>
+                            <div>
+                                <h3>强实名入场，人票证一致</h3>
+                                <p>巡演全程实行强实名观演政策，入场需核验身份证、电子票与人脸信息，三者信息不一致将无法入场。官方售票平台为大麦、猫眼，无第三方非正规售票通道。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">02</span>
+                            <div>
+                                <h3>不夜排，不聚集</h3>
+                                <p>首站开唱前，王俊凯曾发文提醒观众不要夜排、禁止非官方直播。提前到场不等于通宵守候，把体力留给演出本身。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">03</span>
+                            <div>
+                                <h3>女性友好服务设施</h3>
+                                <p>首站期间，场馆增设女性友好服务设施。需要帮助时，可优先联系场馆工作人员或官方服务点。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">04</span>
+                            <div>
+                                <h3>拍摄遵守现场规定</h3>
+                                <p>观演时遵守场馆与演出方的拍摄规定，不使用闪光灯，不长时间站立遮挡后排视线。把手机放低一点，也把合唱留给自己。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">05</span>
+                            <div>
+                                <h3>认准官方信息，谨防诈骗</h3>
+                                <p>五城十场门票已全部售罄，后续不再新增巡演场次。凡是“内部票”“代抢补票”“巡演加场”等说法，请一律以官方账号为准。</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="idx">06</span>
+                            <div>
+                                <h3>电影排片以影院为准</h3>
+                                <p>同名演唱会电影已于 2026 年 12 月 12 日全国公映。不同影厅制式与排片会随时间调整，购票与场次请以影院官方渠道为准。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="guide-block">
+                    <div class="sec-head">
+                        <div class="sec-head-main">
+                            <span class="sec-no">02</span>
+                            <div>
+                                <h2>常见问题</h2>
+                                <p>点击问题展开答案</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion" id="faq">
+                        <div class="acc-item is-open">
+                            <button class="acc-trigger" type="button" aria-expanded="true">
+                                <span>巡演还会加场吗？</span>
+                                <span class="plus" aria-hidden="true"></span>
+                            </button>
+                            <div class="acc-panel">
+                                不会。本轮巡演为全国巡回，首站重庆于 7 月 18 日至 19 日开唱后，依次走过广州、南京、北京，10 月在贵阳收官；五城各演两场、合计十场，门票全部售罄，后续不再新增任何巡演场次。电影是巡演之后另一种见面方式。
+                            </div>
+                        </div>
+                        <div class="acc-item">
+                            <button class="acc-trigger" type="button" aria-expanded="false">
+                                <span>电影是剧情片吗？和巡演是什么关系？</span>
+                                <span class="plus" aria-hidden="true"></span>
+                            </button>
+                            <div class="acc-panel">
+                                《王俊凯“当·潮汐漫溢”演唱会》是一部演唱会纪录影片，不是虚构剧情片。全片聚焦演唱会现场，收录 28 首歌曲，片长 98 分钟，内容依托巡演北京站现场，用舞台、音乐与现场影像纪实呈现。
+                            </div>
+                        </div>
+                        <div class="acc-item">
+                            <button class="acc-trigger" type="button" aria-expanded="false">
+                                <span>没有去过现场，能看懂电影吗？</span>
+                                <span class="plus" aria-hidden="true"></span>
+                            </button>
+                            <div class="acc-panel">
+                                可以。影片按演唱会本身的曲目与情绪线展开，不需要提前了解任何剧情设定。相反，不少观众把电影当作一次“迟到的入场”：没抢到票的人，也能在银幕前听到同一场合唱。
+                            </div>
+                        </div>
+                        <div class="acc-item">
+                            <button class="acc-trigger" type="button" aria-expanded="false">
+                                <span>网上还能看到“买票”“转票”信息，可信吗？</span>
+                                <span class="plus" aria-hidden="true"></span>
+                            </button>
+                            <div class="acc-panel">
+                                请谨慎对待。巡演十场门票均已售罄且不再加场，官方售票平台为大麦、猫眼。本站是课程设计性质的资料整理站，不提供任何购票、转票或代拍服务，也无法核实第三方票务信息。
+                            </div>
+                        </div>
+                        <div class="acc-item">
+                            <button class="acc-trigger" type="button" aria-expanded="false">
+                                <span>本站的文字和图片资料从哪里来？</span>
+                                <span class="plus" aria-hidden="true"></span>
+                            </button>
+                            <div class="acc-panel">
+                                巡演与电影信息整理自百度百科、国际在线、北方网、新黄河、证券日报等公开报道；主视觉与现场大屏图（bj1、bj2）及小螃蟹原画来自课程提供的素材；电影海报与部分舞台照来自微博、百度图片等公开网络渠道，仅用于课程学习展示，版权归原作者所有。
+                            </div>
+                        </div>
+                        <div class="acc-item">
+                            <button class="acc-trigger" type="button" aria-expanded="false">
+                                <span>留言墙的留言会保存多久？</span>
+                                <span class="plus" aria-hidden="true"></span>
+                            </button>
+                            <div class="acc-panel">
+                                留言通过浏览器本地存储（localStorage）保存在你自己的电脑上，不会上传到任何服务器，也不会被其他访客看到。清除浏览器数据、更换浏览器或更换电脑后，留言会随之消失。
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="guide-block">
+                    <div class="note-box">
+                        <h3>给小螃蟹的三句话</h3>
+                        <p>① 应援色是蓝色：从主视觉到小螃蟹，蓝一直是「当·潮汐漫溢」的底色。</p>
+                        <p>② 文明应援：不夜排、不聚集、不购买非官方周边，把喜欢留在合适的距离里。</p>
+                        <p>③ 好好生活，下次再见：巡演会收官，电影会下映，但“多多见面”的约定可以一直留着。</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 右栏：应援留言墙（表单 + 列表） -->
+            <aside class="message-card" id="wall" aria-label="应援留言墙">
+                <div class="message-card-head">
+                    <img src="images/mascot/crab.png" alt="小螃蟹">
+                    <div>
+                        <h2>应援留言墙</h2>
+                        <p>写一句想说的话，贴上墙</p>
+                    </div>
+                </div>
+
+                <form id="messageForm" action="#" method="post" novalidate>
+                    <div class="form-two">
+                        <div class="form-row">
+                            <label for="nickname">昵称 <b>*</b></label>
+                            <input type="text" id="nickname" name="nickname" maxlength="12" placeholder="2–12 个字" autocomplete="off">
+                        </div>
+                        <div class="form-row">
+                            <label for="city">所在城市 <b>*</b></label>
+                            <select id="city" name="city">
+                                <option value="">请选择</option>
+                                <option value="重庆">重庆</option>
+                                <option value="广州">广州</option>
+                                <option value="南京">南京</option>
+                                <option value="北京">北京</option>
+                                <option value="贵阳">贵阳</option>
+                                <option value="其他城市">其他城市</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <label for="content">想说的话 <b>*</b></label>
+                        <textarea id="content" name="content" maxlength="120" placeholder="写下你与「当·潮汐漫溢」有关的一句话（10–120 字）"></textarea>
+                        <div class="form-meta" id="charMeta">
+                            <span>至少 10 个字</span>
+                            <span><b id="charCount">0</b> / 120</span>
+                        </div>
+                    </div>
+                    <p class="form-msg" id="formMsg" role="alert" aria-live="polite"></p>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-solid">贴上留言墙</button>
+                        <button type="reset" class="btn btn-quiet">重新填写</button>
+                    </div>
+                </form>
+
+                <div class="wall-head">
+                    <span>留言墙 <b id="wallCount">3</b> 条</span>
+                    <span>最新在前</span>
+                </div>
+
+                <div class="wall" id="wallList">
+                    <div class="wall-item">
+                        <div class="wall-item-top">
+                            <strong>小螃蟹·渝</strong>
+                            <span>重庆 · 2026.07.18 21:30</span>
+                        </div>
+                        <p>从《破晓》开场那一刻起，整个夏天都在发光。潮水退去之后，还好有电影把这一晚留下来。</p>
+                    </div>
+                    <div class="wall-item">
+                        <div class="wall-item-top">
+                            <strong>蓝海边的风</strong>
+                            <span>广州 · 2026.08.15 22:10</span>
+                        </div>
+                        <p>四面台转起来的时候，真的像被潮汐包围。谢谢你把《WJK》的首唱留在广州。</p>
+                    </div>
+                    <div class="wall-item">
+                        <div class="wall-item-top">
+                            <strong>五棵松的星</strong>
+                            <span>北京 · 2026.09.20 22:05</span>
+                        </div>
+                        <p>生日前夕的五棵松，全场一起唱《那页夏天》。十二月的银幕上又听见了那晚的合唱。</p>
+                    </div>
+                </div>
+
+                <p class="gallery-note" style="margin-top:12px;">
+                    留言仅保存在当前浏览器本地（localStorage），不会上传服务器；清除浏览器数据后留言会消失。
+                </p>
+            </aside>
+        </div>
+
+        <nav class="detail-footer-nav" aria-label="页面跳转">
+            <a class="back-link" href="index.html">← 返回首页</a>
+            <a class="back-link" href="tour.html">查看巡演档案 →</a>
+            <a class="back-link" href="film.html">查看电影专题 →</a>
+        </nav>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap footer-top">
+        <div class="footer-brand">
+            <img src="images/mascot/crab.png" alt="小螃蟹站标">
+            <div>
+                <strong>潮汐漫溢</strong>
+                <p>王俊凯「当·潮汐漫溢」巡演与同名演唱会电影资料整理。非官方站点，仅作课程设计展示。</p>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>栏目导航</h4>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="tour.html">巡演档案</a></li>
+                <li><a href="film.html">电影专题</a></li>
+                <li><a href="gallery.html">光影图集</a></li>
+                <li><a href="guide.html">观演指南</a></li>
+                <li><a href="about.html">关于本站</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>本页导航</h4>
+            <ul>
+                <li><a href="guide.html#faq">常见问题</a></li>
+                <li><a href="guide.html#wall">应援留言墙</a></li>
+                <li><a href="film.html#timeline">电影时间线</a></li>
+                <li><a href="about.html">资料来源说明</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>课程信息</h4>
+            <address>
+                <p>地址：人工智能学院</p>
+                <p>《网站开发技术》课程设计</p>
+                <p>© 2026 潮汐漫溢 · 仅用于课程学习展示</p>
+            </address>
+            <p class="student-line">姓名：<b>________</b>　学号：<b>____________</b></p>
+        </div>
+    </div>
+    <div class="wrap footer-bottom">
+        <span>潮汐漫溢 · ENDLESSLY · 2026</span>
+        <span>演出与电影信息整理自公开报道，图片版权归原作者所有。</span>
+    </div>
+</footer>
+
+<button id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+<script src="js/main.js"></script>
+</body>
+</html>
